@@ -86,6 +86,13 @@
       "dependencyDashboardApproval": true
     },
     {
+      "description": "Keep the Afero replacement pinned while Terraform 0.12 snapshotFS requires the older interface.",
+      "matchManagers": ["gomod"],
+      "matchDepTypes": ["replace"],
+      "matchPackageNames": ["github.com/spf13/afero"],
+      "enabled": false
+    },
+    {
       "description": "Keep major updates isolated and require manual review.",
       "matchManagers": [
         "gomod",
