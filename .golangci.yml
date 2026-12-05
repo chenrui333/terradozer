@@ -16,6 +16,7 @@ linters:
     - err113
     - errorlint
     - exhaustruct
+    - exhaustruct_v5
     - forbidigo
     - forcetypeassert
     - funcorder
