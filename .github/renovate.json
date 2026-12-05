@@ -11,9 +11,9 @@
   ],
   "timezone": "America/New_York",
   "dependencyDashboard": true,
-  "automerge": true,
+  "minimumReleaseAge": "3 days",
   "automergeType": "pr",
-  "platformAutomerge": true,
+  "platformAutomerge": false,
   "labels": [
     "dependencies"
   ],
