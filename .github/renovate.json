@@ -10,9 +10,6 @@
     "github-actions"
   ],
   "timezone": "America/New_York",
-  "schedule": [
-    "after 9am and before 5pm every weekday"
-  ],
   "dependencyDashboard": true,
   "automerge": true,
   "automergeType": "pr",
@@ -27,6 +24,13 @@
   "semanticCommitType": "chore",
   "semanticCommitScope": "deps",
   "packageRules": [
+    {
+      "description": "Skip repeated changelog lookups for AWS SDK v2 modules in grouped non-major Go updates.",
+      "matchManagers": ["gomod"],
+      "matchPackageNames": ["github.com/aws/aws-sdk-go-v2", "github.com/aws/aws-sdk-go-v2/**"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "fetchChangeLogs": "off"
+    },
     {
       "description": "Group all non-major Go module updates and enable automerge.",
       "matchManagers": [
