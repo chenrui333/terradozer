@@ -10,7 +10,9 @@
     "github-actions"
   ],
   "timezone": "America/New_York",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "minimumReleaseAge": "3 days",
   "automergeType": "pr",
   "platformAutomerge": false,
