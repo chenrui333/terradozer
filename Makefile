@@ -1,5 +1,5 @@
 PKG_LIST              := $(shell go list ./...)
-GOLANGCI_LINT_VERSION := v2.12.1
+GOLANGCI_LINT_VERSION := v2.15.0
 
 .PHONY: setup
 setup: ## Install build, test, and lint dependencies
