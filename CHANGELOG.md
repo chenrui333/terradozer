@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.3.2 - 2026-12-06
+
+### Changed
+
+- Update AWS SDK for Go v2 modules while retaining the Afero replacement required by Terraform 0.12.
+
+### Security
+
+- Update gRPC to v1.83.2, OpenTelemetry SDK and trace to v1.47.0, and go-jose to v4.1.6.
+- Update `golang.org/x/crypto` to v0.55.0, `golang.org/x/net` to v0.58.0, and `klauspost/compress` to v1.18.7.
+
 ## v0.3.1 - 2026-05-28
 
 ### Fixed
