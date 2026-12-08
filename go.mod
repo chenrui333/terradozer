@@ -55,7 +55,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ecr v1.70.1
 	github.com/aws/aws-sdk-go-v2/service/ecrpublic v1.48.1
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3
-	github.com/aws/aws-sdk-go-v2/service/efs v1.52.1
+	github.com/aws/aws-sdk-go-v2/service/efs v1.53.0
 	github.com/aws/aws-sdk-go-v2/service/eks v1.106.0
 	github.com/aws/aws-sdk-go-v2/service/elasticache v1.66.3
 	github.com/aws/aws-sdk-go-v2/service/elasticbeanstalk v1.45.3
@@ -100,7 +100,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/organizations v1.63.3
 	github.com/aws/aws-sdk-go-v2/service/pinpoint v1.48.15
 	github.com/aws/aws-sdk-go-v2/service/qldb v1.32.2
-	github.com/aws/aws-sdk-go-v2/service/quicksight v1.141.1
+	github.com/aws/aws-sdk-go-v2/service/quicksight v1.142.0
 	github.com/aws/aws-sdk-go-v2/service/ram v1.46.4
 	github.com/aws/aws-sdk-go-v2/service/rds v1.136.0
 	github.com/aws/aws-sdk-go-v2/service/redshift v1.73.1

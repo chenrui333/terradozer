@@ -222,6 +222,8 @@ github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3 h1:R59Acpk4hghRLi6eOx1IYiNYBM+
 github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3/go.mod h1:KITKukkDG+rBj9Y+c4YXkvwUBiNM6wjYBJzCXNm+1Og=
 github.com/aws/aws-sdk-go-v2/service/efs v1.52.1 h1:tW+u0AatytrRMTpWuYspruJEY2VGVEMHcBq07voSDuU=
 github.com/aws/aws-sdk-go-v2/service/efs v1.52.1/go.mod h1:b+be7gv6fFt/gsw709moLa6RLErQY2WCdJk8eKKMxlA=
+github.com/aws/aws-sdk-go-v2/service/efs v1.53.0 h1:67mwPXjMHOlhoxleLWNSoGN7lLg7cJmZJUhJI/2wR/4=
+github.com/aws/aws-sdk-go-v2/service/efs v1.53.0/go.mod h1:b+be7gv6fFt/gsw709moLa6RLErQY2WCdJk8eKKMxlA=
 github.com/aws/aws-sdk-go-v2/service/eks v1.106.0 h1:+NrOTkXj2IPmThf66AqlZSEd2ybMT13BkAWWYVUAEvc=
 github.com/aws/aws-sdk-go-v2/service/eks v1.106.0/go.mod h1:W/CVm6ObM/YQkcbbttTF8MwnS3WMrCrKaZ+fbzsyqUE=
 github.com/aws/aws-sdk-go-v2/service/elasticache v1.66.3 h1:dw4LQ4F4G3oNXyRBUyFV37hkO0XyrDuDT/B7uYw/67w=
@@ -322,6 +324,8 @@ github.com/aws/aws-sdk-go-v2/service/qldb v1.32.2 h1:tSctQisNHgXnDmyoOdLXkSQmHYo
 github.com/aws/aws-sdk-go-v2/service/qldb v1.32.2/go.mod h1:m6bmXbLs5XiGnTLcgKn9eNk5+GCO5e/wHQsIuN7d1Tw=
 github.com/aws/aws-sdk-go-v2/service/quicksight v1.141.1 h1:AxX1LqkIwKRBh/YjqNbHxFpGA2pHVpEcJaeqVywDvtE=
 github.com/aws/aws-sdk-go-v2/service/quicksight v1.141.1/go.mod h1:OHIAlTvqu0wA9ibi2mvpr7d7XidLf2QqKiPjB9y5jTo=
+github.com/aws/aws-sdk-go-v2/service/quicksight v1.142.0 h1:qJbiKjK/HEF6Np2GB49StHrM8VXObOtHqnQt56LaqmA=
+github.com/aws/aws-sdk-go-v2/service/quicksight v1.142.0/go.mod h1:OHIAlTvqu0wA9ibi2mvpr7d7XidLf2QqKiPjB9y5jTo=
 github.com/aws/aws-sdk-go-v2/service/ram v1.46.4 h1:ei9I6ZZ+2U590nF6E8pu21/Ia56Ol51P/+R5FBKkFWA=
 github.com/aws/aws-sdk-go-v2/service/ram v1.46.4/go.mod h1:jnNLvTGJf+Zvv772vsJBlJteU/bWxRAwhOaR6obTfnM=
 github.com/aws/aws-sdk-go-v2/service/rds v1.136.0 h1:RwksDPSJ9gJI4l+FvdDc0YfsGR3plqIKheuyAphWyp0=
