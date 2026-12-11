@@ -6,7 +6,7 @@ require (
 	github.com/apex/log v1.9.0
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.26
+	github.com/aws/aws-sdk-go-v2/config v1.33.27
 	github.com/aws/aws-sdk-go-v2/service/accessanalyzer v1.57.15
 	github.com/aws/aws-sdk-go-v2/service/acm v1.53.1
 	github.com/aws/aws-sdk-go-v2/service/acmpca v1.58.0
@@ -25,14 +25,14 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloud9 v1.42.15
 	github.com/aws/aws-sdk-go-v2/service/cloudformation v1.87.1
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.78.3
-	github.com/aws/aws-sdk-go-v2/service/cloudhsmv2 v1.44.3
+	github.com/aws/aws-sdk-go-v2/service/cloudhsmv2 v1.45.0
 	github.com/aws/aws-sdk-go-v2/service/cloudtrail v1.65.15
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.1
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchevents v1.41.15
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.5
 	github.com/aws/aws-sdk-go-v2/service/codeartifact v1.48.9
 	github.com/aws/aws-sdk-go-v2/service/codebuild v1.79.3
-	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.10
+	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.11
 	github.com/aws/aws-sdk-go-v2/service/codedeploy v1.47.3
 	github.com/aws/aws-sdk-go-v2/service/codepipeline v1.57.3
 	github.com/aws/aws-sdk-go-v2/service/codestarconnections v1.44.16
@@ -72,7 +72,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/globalaccelerator v1.45.15
 	github.com/aws/aws-sdk-go-v2/service/glue v1.178.1
 	github.com/aws/aws-sdk-go-v2/service/guardduty v1.102.3
-	github.com/aws/aws-sdk-go-v2/service/iam v1.69.0
+	github.com/aws/aws-sdk-go-v2/service/iam v1.70.0
 	github.com/aws/aws-sdk-go-v2/service/imagebuilder v1.70.3
 	github.com/aws/aws-sdk-go-v2/service/inspector v1.39.15
 	github.com/aws/aws-sdk-go-v2/service/iot v1.84.15
@@ -97,7 +97,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/neptune v1.55.3
 	github.com/aws/aws-sdk-go-v2/service/networkfirewall v1.82.3
 	github.com/aws/aws-sdk-go-v2/service/opsworks v1.31.0
-	github.com/aws/aws-sdk-go-v2/service/organizations v1.63.3
+	github.com/aws/aws-sdk-go-v2/service/organizations v1.64.0
 	github.com/aws/aws-sdk-go-v2/service/pinpoint v1.48.15
 	github.com/aws/aws-sdk-go-v2/service/qldb v1.32.2
 	github.com/aws/aws-sdk-go-v2/service/quicksight v1.142.0
@@ -110,7 +110,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
 	github.com/aws/aws-sdk-go-v2/service/s3control v1.82.1
 	github.com/aws/aws-sdk-go-v2/service/s3outposts v1.43.8
-	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.294.1
+	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.295.0
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.51.3
 	github.com/aws/aws-sdk-go-v2/service/securityhub v1.88.3
 	github.com/aws/aws-sdk-go-v2/service/servicecatalog v1.50.3
@@ -124,8 +124,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.53.3
 	github.com/aws/aws-sdk-go-v2/service/ssm v1.84.3
 	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.53.3
-	github.com/aws/aws-sdk-go-v2/service/storagegateway v1.52.15
-	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0
+	github.com/aws/aws-sdk-go-v2/service/storagegateway v1.53.0
+	github.com/aws/aws-sdk-go-v2/service/sts v1.55.0
 	github.com/aws/aws-sdk-go-v2/service/swf v1.44.3
 	github.com/aws/aws-sdk-go-v2/service/synthetics v1.53.8
 	github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.45.9
@@ -134,7 +134,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/wafregional v1.40.9
 	github.com/aws/aws-sdk-go-v2/service/wafv2 v1.89.0
 	github.com/aws/aws-sdk-go-v2/service/worklink v1.23.2
-	github.com/aws/aws-sdk-go-v2/service/workspaces v1.87.1
+	github.com/aws/aws-sdk-go-v2/service/workspaces v1.88.0
 	github.com/aws/aws-sdk-go-v2/service/xray v1.46.10
 	github.com/fatih/color v1.19.0
 	github.com/gruntwork-io/terratest v0.23.0
@@ -171,7 +171,7 @@ require (
 	github.com/apparentlymart/go-textseg/v12 v12.0.0 // indirect
 	github.com/armon/go-radix v1.0.0 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.29 // indirect
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.7 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.8 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.12 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.15 // indirect
