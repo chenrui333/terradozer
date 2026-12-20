@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.1
 	github.com/aws/aws-sdk-go-v2/service/accessanalyzer v1.59.1
-	github.com/aws/aws-sdk-go-v2/service/acm v1.55.1
+	github.com/aws/aws-sdk-go-v2/service/acm v1.56.0
 	github.com/aws/aws-sdk-go-v2/service/acmpca v1.60.1
 	github.com/aws/aws-sdk-go-v2/service/apigateway v1.55.1
 	github.com/aws/aws-sdk-go-v2/service/apigatewayv2 v1.48.1
@@ -29,9 +29,9 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudtrail v1.67.1
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.79.1
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchevents v1.43.1
-	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.94.1
+	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.95.0
 	github.com/aws/aws-sdk-go-v2/service/codeartifact v1.50.1
-	github.com/aws/aws-sdk-go-v2/service/codebuild v1.81.1
+	github.com/aws/aws-sdk-go-v2/service/codebuild v1.82.0
 	github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.1
 	github.com/aws/aws-sdk-go-v2/service/codedeploy v1.49.1
 	github.com/aws/aws-sdk-go-v2/service/codepipeline v1.59.1
@@ -51,10 +51,10 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/dlm v1.48.1
 	github.com/aws/aws-sdk-go-v2/service/docdb v1.61.1
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.1
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.1
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.356.0
 	github.com/aws/aws-sdk-go-v2/service/ecr v1.72.1
 	github.com/aws/aws-sdk-go-v2/service/ecrpublic v1.50.1
-	github.com/aws/aws-sdk-go-v2/service/ecs v1.108.1
+	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.0
 	github.com/aws/aws-sdk-go-v2/service/efs v1.55.1
 	github.com/aws/aws-sdk-go-v2/service/eks v1.108.1
 	github.com/aws/aws-sdk-go-v2/service/elasticache v1.68.1
@@ -71,7 +71,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/glacier v1.43.1
 	github.com/aws/aws-sdk-go-v2/service/globalaccelerator v1.47.1
 	github.com/aws/aws-sdk-go-v2/service/glue v1.181.0
-	github.com/aws/aws-sdk-go-v2/service/guardduty v1.104.1
+	github.com/aws/aws-sdk-go-v2/service/guardduty v1.104.2
 	github.com/aws/aws-sdk-go-v2/service/iam v1.72.1
 	github.com/aws/aws-sdk-go-v2/service/imagebuilder v1.72.1
 	github.com/aws/aws-sdk-go-v2/service/inspector v1.41.1
@@ -83,7 +83,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/kinesisvideo v1.45.1
 	github.com/aws/aws-sdk-go-v2/service/kms v1.65.1
 	github.com/aws/aws-sdk-go-v2/service/lakeformation v1.62.1
-	github.com/aws/aws-sdk-go-v2/service/lambda v1.121.1
+	github.com/aws/aws-sdk-go-v2/service/lambda v1.122.0
 	github.com/aws/aws-sdk-go-v2/service/lexmodelbuildingservice v1.46.1
 	github.com/aws/aws-sdk-go-v2/service/licensemanager v1.50.1
 	github.com/aws/aws-sdk-go-v2/service/lightsail v1.74.1
@@ -105,12 +105,12 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/rds v1.139.0
 	github.com/aws/aws-sdk-go-v2/service/redshift v1.75.1
 	github.com/aws/aws-sdk-go-v2/service/resourcegroups v1.44.1
-	github.com/aws/aws-sdk-go-v2/service/route53 v1.75.1
+	github.com/aws/aws-sdk-go-v2/service/route53 v1.76.0
 	github.com/aws/aws-sdk-go-v2/service/route53resolver v1.57.1
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.1
 	github.com/aws/aws-sdk-go-v2/service/s3control v1.84.1
 	github.com/aws/aws-sdk-go-v2/service/s3outposts v1.45.1
-	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.299.0
+	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.300.0
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.1
 	github.com/aws/aws-sdk-go-v2/service/securityhub v1.91.0
 	github.com/aws/aws-sdk-go-v2/service/servicecatalog v1.52.1
@@ -143,7 +143,7 @@ require (
 	github.com/hashicorp/terraform v0.12.31
 	github.com/mitchellh/cli v1.1.5
 	github.com/mitchellh/go-homedir v1.1.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/gomega v1.46.0
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1
 	github.com/zclconf/go-cty v1.7.1
