@@ -23,7 +23,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/batch v1.81.2
 	github.com/aws/aws-sdk-go-v2/service/budgets v1.56.2
 	github.com/aws/aws-sdk-go-v2/service/cloud9 v1.44.2
-	github.com/aws/aws-sdk-go-v2/service/cloudformation v1.89.2
+	github.com/aws/aws-sdk-go-v2/service/cloudformation v1.90.0
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.81.0
 	github.com/aws/aws-sdk-go-v2/service/cloudhsmv2 v1.47.2
 	github.com/aws/aws-sdk-go-v2/service/cloudtrail v1.67.2
@@ -106,13 +106,13 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/redshift v1.75.2
 	github.com/aws/aws-sdk-go-v2/service/resourcegroups v1.44.2
 	github.com/aws/aws-sdk-go-v2/service/route53 v1.76.1
-	github.com/aws/aws-sdk-go-v2/service/route53resolver v1.57.2
+	github.com/aws/aws-sdk-go-v2/service/route53resolver v1.57.3
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
 	github.com/aws/aws-sdk-go-v2/service/s3control v1.84.2
 	github.com/aws/aws-sdk-go-v2/service/s3outposts v1.45.2
-	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.300.1
+	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.301.0
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.2
-	github.com/aws/aws-sdk-go-v2/service/securityhub v1.91.1
+	github.com/aws/aws-sdk-go-v2/service/securityhub v1.92.0
 	github.com/aws/aws-sdk-go-v2/service/servicecatalog v1.52.2
 	github.com/aws/aws-sdk-go-v2/service/servicediscovery v1.52.2
 	github.com/aws/aws-sdk-go-v2/service/servicequotas v1.45.2
@@ -134,7 +134,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/wafregional v1.42.2
 	github.com/aws/aws-sdk-go-v2/service/wafv2 v1.91.2
 	github.com/aws/aws-sdk-go-v2/service/worklink v1.23.2
-	github.com/aws/aws-sdk-go-v2/service/workspaces v1.90.2
+	github.com/aws/aws-sdk-go-v2/service/workspaces v1.91.0
 	github.com/aws/aws-sdk-go-v2/service/xray v1.48.2
 	github.com/fatih/color v1.19.0
 	github.com/gruntwork-io/terratest v0.23.0
@@ -143,7 +143,7 @@ require (
 	github.com/hashicorp/terraform v0.12.31
 	github.com/mitchellh/cli v1.1.5
 	github.com/mitchellh/go-homedir v1.1.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.2
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1
 	github.com/zclconf/go-cty v1.7.1
